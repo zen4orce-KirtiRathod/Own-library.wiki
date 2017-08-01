@@ -10,7 +10,7 @@
 
 **2. Use HTML tags to show two tables in one single page**
 
-<apex:page>
+    <apex:page>
 	<table>
 		<tbody>
 			<tr>
